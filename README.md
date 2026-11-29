@@ -127,7 +127,7 @@ Os valores de `10min` são da execução final dos notebooks. Os de `1h`, `30min
  
 | Modelo | MAE | RMSE | R² | Melhor época | Parada |
 |---|---|---|---|---|---|
-| **GRU** | 0,1975 kW | 0,3472 kW | 0,8266 | 19 | 24 |
+| **GRU** | 0,1972 kW | 0,3472 kW | 0,8273 | 19 | 24 |
 | **LSTM** | 0,2038 kW | 0,3513 kW | 0,8224 | 15 | 20 |
  
 Janelas utilizadas: 165.071 de treinamento (incluindo a validação) e 41.160 de teste.
