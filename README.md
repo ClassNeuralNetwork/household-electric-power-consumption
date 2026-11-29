@@ -24,6 +24,7 @@ A partir das **24 horas anteriores**, cada modelo prevê a potência ativa globa
 - **Identificador no KaggleHub:** `uciml/electric-power-consumption-data-set`
 - **Arquivo utilizado:** `household_power_consumption.txt`
 - **Conteúdo:** 2.075.259 registros por minuto de uma residência em Sceaux (França), de dezembro de 2006 a novembro de 2010
+
 | Variável | Descrição |
 |---|---|
 | `Global_active_power` | Potência ativa global (kW), **alvo** |
